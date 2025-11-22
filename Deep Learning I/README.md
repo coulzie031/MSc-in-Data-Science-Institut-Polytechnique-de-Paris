@@ -1,0 +1,3 @@
+# Deep Learning I
+
+The course covered the fundamental tools and methods of deep learning. We studied core architectures such as fully connected networks, convolutional neural networks (CNNs) and recurrent neural networks (RNNs). The program also included several hands-on lab sessions, where we implemented and trained models on practical tasks. The teacher was **Geoffrey Peter**. His website : https://perso.telecom-paristech.fr/gpeeters/index.html
